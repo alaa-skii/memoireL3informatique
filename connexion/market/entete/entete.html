@@ -1,0 +1,96 @@
+
+<html>
+    <head>
+        <link rel="stylesheet" href="/memoire L3/connexion/market/entete/entete.css"></link>
+        <script>
+            /*
+            href css لا يعمل الا من السرفر عبر الرابط بسبب الروت ايلمنت لان 
+            in php :C:/xampp/htdocs/memoire L3/connexion/market/entete/entete.css true found and run   the root here is "C:/xampp/htdocs" 
+            in disk:C:/memoire L3/connexion/market/entete/entete.css dont found because c->programefiles->....... because in disk the root is just "C:"
+            */
+        </script>
+    <script>
+       
+window.onload=function(){
+
+ let mode =localStorage.getItem("theme");
+
+  if (mode === null) {
+        mode = "morning";
+        localStorage.setItem("theme", mode);
+    }
+
+if(mode==="night")
+{
+    
+    document.body.style.backgroundColor="black";
+ document.body.style.color="white";        
+
+}
+    else
+{
+    
+    document.body.style.backgroundColor="white";
+ document.body.style.color="black";        
+}
+}
+
+
+       function modeSombre()
+       {
+    let mode =localStorage.getItem("theme");
+
+
+
+if(mode==="night")
+{
+    
+    document.body.style.backgroundColor="white";
+ document.body.style.color="black";        
+      localStorage.setItem("theme","morning");
+
+}
+
+    else
+{
+    
+    document.body.style.backgroundColor="black";
+ document.body.style.color="white";        
+      localStorage.setItem("theme","night");
+}
+    
+}
+
+ function log_out()
+  {
+    fetch("log_out.php")
+    .then(function(res){
+        return res.text();
+    }).then(function(data){
+console.log(data);
+        window.location.href = "http://localhost/memoire%20L3/connexion";
+
+})
+  }
+
+    </script>
+    </head>
+    <body>
+<div>
+        <div id="menu">
+            <img src="/memoire L3/connexion/market/entete/images/chokolagif.gif"height="150"width="150" >
+    <img id="icon" src="/memoire L3/connexion/market/entete/images/chokolmarket.jpg ">
+    <a class="a1" href="/memoire L3/connexion/market/market.php">home</a>
+    <a class="a1" href="/memoire L3/connexion/market/produits/produits.php">produites</a>
+    <a class="a1" href="/memoire L3/connexion/market/contacter/contacter.php">commenteur</a>
+    <a class="a1" href="/memoire L3/connexion/market/games/games.html">games</a>
+
+  <button id="buttonModeSombre" onclick="modeSombre()"><img id="modeSombre" src="/memoire L3/connexion/market/entete/images/mode-nuit.png"></button> 
+ 
+</div>
+</div>
+    <div id="vide"></div>
+
+    </body>
+</html>
+<script>//when we include file this file included use the bahavore of the file who include it like in market php in entete.html css href for market href=entete/entete.css</script>

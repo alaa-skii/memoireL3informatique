@@ -1,0 +1,83 @@
+#imgentete{
+    height:100%;
+    width:100%;
+    border-radius: 50px;
+}
+.div1{
+    height:500px;
+    width:300px;
+    border:double 2px;
+    display:inline-block;
+    margin-left:3%;
+    margin-top: 3%;
+    border-radius: 30px;
+    background-color: rgba(255, 255, 255, 0.808);
+    transition:0.2s;
+}
+#imgdiv{
+    height: 70%;
+    width: 100%;
+    border-radius: 30px;;
+  
+}
+#p1{
+   
+    padding: 10px;
+  font-family: arial;
+  text-align: center;
+  font-size: 19px;
+  margin-top:1.5px;
+  background-color:#3E2723;
+  color:aliceblue;
+}
+#p2{
+    
+    padding: 6px;
+    margin-top:2.5px;
+    font-family: arial;
+    text-align: center;
+  background-color:#3E2723;
+font-size: 19px;
+color:aliceblue;
+}
+#p3{
+    
+   
+    text-align: center;
+    
+    
+}
+.div1:hover{
+    padding: 10px;
+    transition:0.4s;
+}
+.achat{
+    font-size: 19px;
+ font-family: arial;
+ cursor:pointer;
+ background-color:#3E2723;
+ color:aliceblue;
+
+}
+
+#panierButton{
+   
+    cursor: pointer;
+    position:fixed;
+    left: 1500px;
+    top: 100px;
+   
+}
+#panier{
+    
+ height:60;
+   width:60;    
+}
+span{
+   position: relative;
+   bottom: 40px;
+    left: 7px;
+    font-size: 19px;
+    font-family: arial;
+}
+

@@ -1,0 +1,13 @@
+h1{
+      font-size: 30px;
+      font-family: Arial;
+text-align: center;
+}
+button{
+    margin-top: 100px;
+        font-family: Arial;
+    font-size: 30px;
+    padding: 24px;
+margin-left: 240px;
+cursor: pointer;
+}

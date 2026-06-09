@@ -1,0 +1,37 @@
+#titre{
+     text-align: center;
+    font-family: arial;
+}
+#titres{
+  
+     margin-left: 20px;
+     font-family: arial;
+     color:blue;
+     margin-bottom: 50px;
+}
+    
+    #contenaire{
+        border: double 2px;
+        height:850px;
+        width:1200px;
+                border-radius: 15px;
+    }
+tr{
+     font-family: arial;
+      border:double,1px;
+padding: 30px;
+}
+td{
+     font-family: arial;
+padding: 30px;
+  border:double,1px;
+}
+#scroll{
+    margin-left: 30px;
+   height: 720px;   
+   width: 900px;
+    overflow-y: auto;    /* scroll عمودي */
+    border: 1px solid black;
+
+}
+

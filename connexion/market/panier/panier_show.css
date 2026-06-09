@@ -1,0 +1,72 @@
+body{
+    background-color: bisque;
+}
+.container{
+border: double,2px;
+height:300px;
+width:1300px;
+font-family: arial;
+font-size: 30px;
+margin-top: 20px;
+background-color:azure;
+border-radius: 10px;
+}
+
+.div1{
+
+height:285px;
+width:240px;
+margin-top: 5px;
+margin-left: 5px;
+display: inline-block;
+ vertical-align: top;
+}
+.div2{
+  
+height:285px;
+width:400px;
+margin-left: 20px;
+margin-top: 5px;
+display: inline-block;
+ vertical-align: top;
+}
+.div3{
+
+ border: double,2px;
+height:285px;
+width:400px;
+margin-left: 190px;
+display: inline-block;
+ vertical-align: top;
+text-align:center;
+margin-top: 3.3px;
+border-radius: 30px;
+
+}
+img{
+    height: 100%;
+    width: 100%;
+}
+span{
+    color:red;
+}
+.acheter{
+   padding: 20px;
+font-family: arial;
+   
+}
+.quantity{
+   text-align: center;
+   height: 40px;
+ 
+}
+.inputQue{
+    width:50px;
+    height:40px;
+    text-align: center;
+    background-color: rgb(240, 216, 216);
+}
+.buttonIncrement{
+     height:40px;
+     width:30px;
+}

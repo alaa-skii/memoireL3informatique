@@ -1,0 +1,67 @@
+#titre{
+    text-align: center;
+    font-family: arial;
+}
+.titres{
+     margin-left: 20px;
+     font-family: arial;
+     color:blue;
+     margin-bottom: 50px;
+}
+.produit{
+    margin-top: 30px;
+    margin-left: 20px;
+    border: double 2px;
+    height: 800px;
+    width: 910px;
+   
+}
+#contenaire{
+        border: double 2px;
+height:850px;
+display: flex;
+        border-radius: 15px;
+
+}
+p{
+     font-family: arial;
+     margin-left:90px;
+     font-size: large;
+
+}
+#inputText{
+     margin-left:90px;
+          font-family: arial;
+
+}
+#inputNumber{
+     margin-left:90px;
+     font-family: arial;
+}     
+
+#inputFile{
+     margin-left:90px;
+     font-family: arial;
+}
+#envoyer{
+        margin-left:90px;
+        margin-top: 30px;
+padding: 15px;  
+cursor: pointer;
+}
+tr{
+     font-family: arial;
+      border:double,1px;
+padding: 30px;
+}
+td{
+     font-family: arial;
+padding: 30px;
+}
+#scroll{
+    margin-left: 30px;
+   height: 600px;   
+    overflow-y: auto;    /* scroll عمودي */
+    border: 1px solid black;
+
+}
